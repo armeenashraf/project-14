@@ -1,0 +1,47 @@
+body{
+    background-color: #d6e3ec;
+}
+nav{
+    display: flex; 
+    background-color: rgb(47, 46, 46);
+    color: white;
+    box-shadow: 5px 5px 10px rgb(122, 179, 181);
+    font-family: Arial, Helvetica, sans-serif;
+}
+ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+position: relative;
+top: -3px;
+left: 20px;
+}
+button{
+background-color: #0087ac;
+padding: 5px 25px;
+color: white;
+border: none;
+border-radius: 13px;
+}
+h1{
+    font-size: 20px;
+    position: relative;
+    left: 40px;
+}
+.side{
+    position: absolute;
+    left: 1090px;
+bottom: 478px;
+}
+.center{
+   position: relative;
+   left: 330px;
+}
+.side2{
+    position: relative;
+    left: 650px;
+}
+.right{
+    position: relative;
+    left: 650px;
+}
